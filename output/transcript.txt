@@ -1,6 +1,0 @@
-[0.00s - 2.00s]  1.Centra
-[2.96s - 4.96s]  2.Centra
-[9.52s - 11.52s]  3.Centra
-[14.56s - 16.56s]  2.Centra
-[16.56s - 18.56s]  3.Centra
-[24.56s - 26.56s]  3.Centra
